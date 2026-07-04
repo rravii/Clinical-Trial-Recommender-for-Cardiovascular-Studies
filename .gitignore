@@ -1,0 +1,15 @@
+.venv
+
+# experiment logging
+wandb/*
+
+# chroma.sqlite3
+data/chroma_db/*
+
+# raw dataset
+data/raw/*
+
+# finetuned model
+models/finetuned_cardio_model/*
+
+

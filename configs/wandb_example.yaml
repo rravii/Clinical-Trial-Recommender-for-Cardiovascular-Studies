@@ -1,0 +1,6 @@
+project: heartmatch-recommender
+entity: your-wandb-entity
+notes: example config — set `WANDB_API_KEY` in your environment
+tags:
+  - retrieval
+  - embeddings

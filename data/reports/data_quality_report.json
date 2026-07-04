@@ -1,0 +1,29 @@
+{
+  "rows":8063,
+  "columns":17,
+  "completeness_pct":96.01,
+  "uniqueness_pct":100.0,
+  "duplicate_nct_rows":0,
+  "top_missing_columns":{
+    "MaxAge":0.621,
+    "MinAge":0.057,
+    "NCTId":0.0,
+    "Title":0.0,
+    "Summary":0.0
+  },
+  "sex_distribution":{
+    "ALL":7783,
+    "FEMALE":238,
+    "MALE":42
+  },
+  "phase_distribution":{
+    "UNKNOWN":6338,
+    "PHASE2":499,
+    "PHASE3":395,
+    "PHASE4":383,
+    "PHASE1":353,
+    "EARLY_PHASE1":95
+  },
+  "min_age_non_negative_pct":100.0,
+  "max_age_gte_min_age_pct":100.0
+}

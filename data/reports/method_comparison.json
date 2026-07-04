@@ -1,0 +1,70 @@
+{
+  "method_a": {
+    "precision_at_k": 0.03233333333333334,
+    "recall_at_k": 0.3233333333333333,
+    "ndcg_at_k": 0.21336821255391242,
+    "mrr": 0.17856481481481482,
+    "num_hits": 0.3233333333333333,
+    "query_idx": 150.5,
+    "found": 0.3233333333333333,
+    "method": "Method A - Baseline",
+    "queries": 300,
+    "k": 10,
+    "found_count": 97
+  },
+  "method_b": {
+    "precision_at_k": 0.04566666666666667,
+    "recall_at_k": 0.45666666666666667,
+    "ndcg_at_k": 0.3214510129191867,
+    "mrr": 0.27972883597883597,
+    "num_hits": 0.45666666666666667,
+    "query_idx": 150.5,
+    "found": 0.45666666666666667,
+    "method": "Method B - Hybrid",
+    "queries": 300,
+    "k": 10,
+    "found_count": 137
+  },
+  "improvement": {
+    "precision_gain": 0.013333333333333329,
+    "recall_gain": 0.13333333333333336,
+    "ndcg_gain": 0.10808280036527429,
+    "mrr_gain": 0.10116402116402115
+  },
+  "method_a_perturbed": {
+    "precision_at_k": 0.02766666666666667,
+    "recall_at_k": 0.27666666666666667,
+    "ndcg_at_k": 0.1620025446462505,
+    "mrr": 0.127005291005291,
+    "num_hits": 0.27666666666666667,
+    "query_idx": 150.5,
+    "found": 0.27666666666666667,
+    "method": "Method A - Baseline (Perturbed)",
+    "queries": 300,
+    "k": 10,
+    "found_count": 83
+  },
+  "method_b_perturbed": {
+    "precision_at_k": 0.043666666666666666,
+    "recall_at_k": 0.43666666666666665,
+    "ndcg_at_k": 0.3155735845130984,
+    "mrr": 0.27781349206349204,
+    "num_hits": 0.43666666666666665,
+    "query_idx": 150.5,
+    "found": 0.43666666666666665,
+    "method": "Method B - Hybrid (Perturbed)",
+    "queries": 300,
+    "k": 10,
+    "found_count": 131
+  },
+  "robustness": {
+    "method_a_precision_drop": -0.00466666666666667,
+    "method_a_recall_drop": -0.046666666666666634,
+    "method_a_ndcg_drop": -0.05136566790766192,
+    "method_a_mrr_drop": -0.051559523809523805,
+    "method_b_precision_drop": -0.0020000000000000018,
+    "method_b_recall_drop": -0.020000000000000018,
+    "method_b_ndcg_drop": -0.005877428406088292,
+    "method_b_mrr_drop": -0.0019153439153439256
+  }
+}

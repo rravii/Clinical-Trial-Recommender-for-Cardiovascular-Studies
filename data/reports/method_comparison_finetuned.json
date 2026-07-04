@@ -1,0 +1,70 @@
+{
+  "method_a": {
+    "precision_at_k": 0.042333333333333334,
+    "recall_at_k": 0.42333333333333334,
+    "ndcg_at_k": 0.26740902817575557,
+    "mrr": 0.21983465608465608,
+    "num_hits": 0.42333333333333334,
+    "query_idx": 150.5,
+    "found": 0.42333333333333334,
+    "method": "Method A - Baseline",
+    "queries": 300,
+    "k": 10,
+    "found_count": 127
+  },
+  "method_b": {
+    "precision_at_k": 0.04733333333333333,
+    "recall_at_k": 0.47333333333333333,
+    "ndcg_at_k": 0.33673477119309364,
+    "mrr": 0.29524338624338625,
+    "num_hits": 0.47333333333333333,
+    "query_idx": 150.5,
+    "found": 0.47333333333333333,
+    "method": "Method B - Hybrid",
+    "queries": 300,
+    "k": 10,
+    "found_count": 142
+  },
+  "improvement": {
+    "precision_gain": 0.0049999999999999975,
+    "recall_gain": 0.04999999999999999,
+    "ndcg_gain": 0.06932574301733807,
+    "mrr_gain": 0.07540873015873018
+  },
+  "method_a_perturbed": {
+    "precision_at_k": 0.04,
+    "recall_at_k": 0.4,
+    "ndcg_at_k": 0.25743458390302937,
+    "mrr": 0.2135687830687831,
+    "num_hits": 0.4,
+    "query_idx": 150.5,
+    "found": 0.4,
+    "method": "Method A - Baseline (Perturbed)",
+    "queries": 300,
+    "k": 10,
+    "found_count": 120
+  },
+  "method_b_perturbed": {
+    "precision_at_k": 0.04733333333333333,
+    "recall_at_k": 0.47333333333333333,
+    "ndcg_at_k": 0.32553118524839203,
+    "mrr": 0.2794007936507937,
+    "num_hits": 0.47333333333333333,
+    "query_idx": 150.5,
+    "found": 0.47333333333333333,
+    "method": "Method B - Hybrid (Perturbed)",
+    "queries": 300,
+    "k": 10,
+    "found_count": 142
+  },
+  "robustness": {
+    "method_a_precision_drop": -0.002333333333333333,
+    "method_a_recall_drop": -0.023333333333333317,
+    "method_a_ndcg_drop": -0.009974444272726202,
+    "method_a_mrr_drop": -0.006265873015872975,
+    "method_b_precision_drop": 0.0,
+    "method_b_recall_drop": 0.0,
+    "method_b_ndcg_drop": -0.01120358594470161,
+    "method_b_mrr_drop": -0.015842592592592575
+  }
+}

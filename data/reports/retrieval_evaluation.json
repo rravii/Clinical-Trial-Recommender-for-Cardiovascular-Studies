@@ -1,0 +1,40 @@
+{
+  "sbert": {
+    "precision_at_k": 0.0975,
+    "recall_at_k": 0.975,
+    "ndcg_at_k": 0.9596713201808635,
+    "mrr": 0.9550000000000001,
+    "queries": 40,
+    "top_k": 10
+  },
+  "tfidf": {
+    "precision_at_k": 0.1,
+    "recall_at_k": 1.0,
+    "ndcg_at_k": 0.9833333333333332,
+    "mrr": 0.9785714285714284,
+    "queries": 40,
+    "top_k": 10
+  },
+  "sbert_perturbed": {
+    "precision_at_k": 0.0975,
+    "recall_at_k": 0.975,
+    "ndcg_at_k": 0.9583333333333333,
+    "mrr": 0.9535714285714285,
+    "queries": 40,
+    "top_k": 10
+  },
+  "tfidf_perturbed": {
+    "precision_at_k": 0.0975,
+    "recall_at_k": 0.975,
+    "ndcg_at_k": 0.9625,
+    "mrr": 0.9583333333333333,
+    "queries": 40,
+    "top_k": 10
+  },
+  "tfidf_best_params": {
+    "ngram_low": 1,
+    "ngram_high": 2,
+    "max_features": 10000,
+    "min_df": 3
+  }
+}

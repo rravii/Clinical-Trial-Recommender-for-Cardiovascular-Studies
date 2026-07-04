@@ -1,0 +1,2702 @@
+[
+    {
+        "query_text": "A 35-year-old Male patient recently diagnosed with Procedural Anxiety is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07485088",
+        "patient_filters": {
+            "age": 35,
+            "sex": "Male",
+            "condition": "Procedural Anxiety"
+        }
+    },
+    {
+        "query_text": "A 57-year-old Male patient recently diagnosed with Heart Failure NYHA Class III is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06783335",
+        "patient_filters": {
+            "age": 57,
+            "sex": "Male",
+            "condition": "Heart Failure NYHA Class III"
+        }
+    },
+    {
+        "query_text": "A 18-year-old Female patient recently diagnosed with Emergency Medical Services is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07008391",
+        "patient_filters": {
+            "age": 18,
+            "sex": "Female",
+            "condition": "Emergency Medical Services"
+        }
+    },
+    {
+        "query_text": "A 37-year-old Female patient recently diagnosed with Lung Cancer (Diagnosis) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07439991",
+        "patient_filters": {
+            "age": 37,
+            "sex": "Female",
+            "condition": "Lung Cancer (Diagnosis)"
+        }
+    },
+    {
+        "query_text": "A 2-year-old Female patient recently diagnosed with Patency of the Ductus Arteriosus Acetaminophen Extreme Prematurity is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06064825",
+        "patient_filters": {
+            "age": 2,
+            "sex": "Female",
+            "condition": "Patency of the Ductus Arteriosus Acetaminophen Extreme Prematurity"
+        }
+    },
+    {
+        "query_text": "A 2-year-old Male patient recently diagnosed with Hypoxic Ischaemic Encephalopathy (HIE) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06643598",
+        "patient_filters": {
+            "age": 2,
+            "sex": "Male",
+            "condition": "Hypoxic Ischaemic Encephalopathy (HIE)"
+        }
+    },
+    {
+        "query_text": "A 39-year-old Female patient recently diagnosed with Mesenteric Vascular Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07460700",
+        "patient_filters": {
+            "age": 39,
+            "sex": "Female",
+            "condition": "Mesenteric Vascular Disease"
+        }
+    },
+    {
+        "query_text": "A 74-year-old Male patient recently diagnosed with Cerebral AV Malformation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06264531",
+        "patient_filters": {
+            "age": 74,
+            "sex": "Male",
+            "condition": "Cerebral AV Malformation"
+        }
+    },
+    {
+        "query_text": "A 80-year-old Female patient recently diagnosed with Chronic Obstructive Pulmonary Disease Moderate is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06072690",
+        "patient_filters": {
+            "age": 80,
+            "sex": "Female",
+            "condition": "Chronic Obstructive Pulmonary Disease Moderate"
+        }
+    },
+    {
+        "query_text": "A 43-year-old Female patient recently diagnosed with Tricuspid Regurgitation Functional is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07385625",
+        "patient_filters": {
+            "age": 43,
+            "sex": "Female",
+            "condition": "Tricuspid Regurgitation Functional"
+        }
+    },
+    {
+        "query_text": "A 66-year-old Female patient recently diagnosed with Cardiovascular Diseases is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05919056",
+        "patient_filters": {
+            "age": 66,
+            "sex": "Female",
+            "condition": "Cardiovascular Diseases"
+        }
+    },
+    {
+        "query_text": "A 74-year-old Female patient recently diagnosed with Covid19 is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04606732",
+        "patient_filters": {
+            "age": 74,
+            "sex": "Female",
+            "condition": "Covid19"
+        }
+    },
+    {
+        "query_text": "A 36-year-old Male patient recently diagnosed with Aortic Arch is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05530304",
+        "patient_filters": {
+            "age": 36,
+            "sex": "Male",
+            "condition": "Aortic Arch"
+        }
+    },
+    {
+        "query_text": "A 35-year-old Male patient recently diagnosed with Dissection of Thoracic Aorta is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07668687",
+        "patient_filters": {
+            "age": 35,
+            "sex": "Male",
+            "condition": "Dissection of Thoracic Aorta"
+        }
+    },
+    {
+        "query_text": "A 50-year-old Female patient recently diagnosed with ICAD - Intracranial Atherosclerotic Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04948749",
+        "patient_filters": {
+            "age": 50,
+            "sex": "Female",
+            "condition": "ICAD - Intracranial Atherosclerotic Disease"
+        }
+    },
+    {
+        "query_text": "A 61-year-old FEMALE patient recently diagnosed with Obesity is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03288207",
+        "patient_filters": {
+            "age": 61,
+            "sex": "FEMALE",
+            "condition": "Obesity"
+        }
+    },
+    {
+        "query_text": "A 63-year-old Female patient recently diagnosed with Fabry Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06539624",
+        "patient_filters": {
+            "age": 63,
+            "sex": "Female",
+            "condition": "Fabry Disease"
+        }
+    },
+    {
+        "query_text": "A 33-year-old FEMALE patient recently diagnosed with Hypertension Disorders in Pregnancy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04520048",
+        "patient_filters": {
+            "age": 33,
+            "sex": "FEMALE",
+            "condition": "Hypertension Disorders in Pregnancy"
+        }
+    },
+    {
+        "query_text": "A 91-year-old Male patient recently diagnosed with Leukodystrophy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03047369",
+        "patient_filters": {
+            "age": 91,
+            "sex": "Male",
+            "condition": "Leukodystrophy"
+        }
+    },
+    {
+        "query_text": "A 57-year-old Male patient recently diagnosed with Type2diabetes is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06229678",
+        "patient_filters": {
+            "age": 57,
+            "sex": "Male",
+            "condition": "Type2diabetes"
+        }
+    },
+    {
+        "query_text": "A 61-year-old Female patient recently diagnosed with Myocardial Infarct is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06562582",
+        "patient_filters": {
+            "age": 61,
+            "sex": "Female",
+            "condition": "Myocardial Infarct"
+        }
+    },
+    {
+        "query_text": "A 24-year-old Male patient recently diagnosed with Vasoplegia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05058612",
+        "patient_filters": {
+            "age": 24,
+            "sex": "Male",
+            "condition": "Vasoplegia"
+        }
+    },
+    {
+        "query_text": "A 23-year-old Male patient recently diagnosed with Venous Thromboembolic Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06232551",
+        "patient_filters": {
+            "age": 23,
+            "sex": "Male",
+            "condition": "Venous Thromboembolic Disease"
+        }
+    },
+    {
+        "query_text": "A 53-year-old Male patient recently diagnosed with Adrenal Incidentaloma is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04127552",
+        "patient_filters": {
+            "age": 53,
+            "sex": "Male",
+            "condition": "Adrenal Incidentaloma"
+        }
+    },
+    {
+        "query_text": "A 31-year-old Female patient recently diagnosed with Stroke With Hemiparesis is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07146789",
+        "patient_filters": {
+            "age": 31,
+            "sex": "Female",
+            "condition": "Stroke With Hemiparesis"
+        }
+    },
+    {
+        "query_text": "A 51-year-old Male patient recently diagnosed with Resistant Hypertension is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07383220",
+        "patient_filters": {
+            "age": 51,
+            "sex": "Male",
+            "condition": "Resistant Hypertension"
+        }
+    },
+    {
+        "query_text": "A 71-year-old Female patient recently diagnosed with Obesity &Amp; Overweight is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07297342",
+        "patient_filters": {
+            "age": 71,
+            "sex": "Female",
+            "condition": "Obesity &Amp; Overweight"
+        }
+    },
+    {
+        "query_text": "A 25-year-old Female patient recently diagnosed with Carotid Stenosis is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04973579",
+        "patient_filters": {
+            "age": 25,
+            "sex": "Female",
+            "condition": "Carotid Stenosis"
+        }
+    },
+    {
+        "query_text": "A 84-year-old Female patient recently diagnosed with Cancer is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07005024",
+        "patient_filters": {
+            "age": 84,
+            "sex": "Female",
+            "condition": "Cancer"
+        }
+    },
+    {
+        "query_text": "A 24-year-old Female patient recently diagnosed with Renal Failure is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06620523",
+        "patient_filters": {
+            "age": 24,
+            "sex": "Female",
+            "condition": "Renal Failure"
+        }
+    },
+    {
+        "query_text": "A 55-year-old Male patient recently diagnosed with Type 2 Diabetes Mellitus (T2DM) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07026539",
+        "patient_filters": {
+            "age": 55,
+            "sex": "Male",
+            "condition": "Type 2 Diabetes Mellitus (T2DM)"
+        }
+    },
+    {
+        "query_text": "A 63-year-old Female patient recently diagnosed with Brain Injury is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06504238",
+        "patient_filters": {
+            "age": 63,
+            "sex": "Female",
+            "condition": "Brain Injury"
+        }
+    },
+    {
+        "query_text": "A 77-year-old Female patient recently diagnosed with SARS CoV-2 Post-Acute Sequelae is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06792214",
+        "patient_filters": {
+            "age": 77,
+            "sex": "Female",
+            "condition": "SARS CoV-2 Post-Acute Sequelae"
+        }
+    },
+    {
+        "query_text": "A 32-year-old Male patient recently diagnosed with Reperfusion Injury is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06564909",
+        "patient_filters": {
+            "age": 32,
+            "sex": "Male",
+            "condition": "Reperfusion Injury"
+        }
+    },
+    {
+        "query_text": "A 79-year-old Male patient recently diagnosed with Carotid Artery Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT02850588",
+        "patient_filters": {
+            "age": 79,
+            "sex": "Male",
+            "condition": "Carotid Artery Disease"
+        }
+    },
+    {
+        "query_text": "A 22-year-old Female patient recently diagnosed with Waldenstr\u00f6m's Macroglobulinemia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03697356",
+        "patient_filters": {
+            "age": 22,
+            "sex": "Female",
+            "condition": "Waldenstr\u00f6m's Macroglobulinemia"
+        }
+    },
+    {
+        "query_text": "A 75-year-old Male patient recently diagnosed with Sick Sinus Syndrome is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07360067",
+        "patient_filters": {
+            "age": 75,
+            "sex": "Male",
+            "condition": "Sick Sinus Syndrome"
+        }
+    },
+    {
+        "query_text": "A 96-year-old Male patient recently diagnosed with Dyslipidemias is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05488431",
+        "patient_filters": {
+            "age": 96,
+            "sex": "Male",
+            "condition": "Dyslipidemias"
+        }
+    },
+    {
+        "query_text": "A 98-year-old Female patient recently diagnosed with Bicuspid Aortic Valve is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT01756222",
+        "patient_filters": {
+            "age": 98,
+            "sex": "Female",
+            "condition": "Bicuspid Aortic Valve"
+        }
+    },
+    {
+        "query_text": "A 61-year-old Female patient recently diagnosed with Stages of Heart Failure is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06673615",
+        "patient_filters": {
+            "age": 61,
+            "sex": "Female",
+            "condition": "Stages of Heart Failure"
+        }
+    },
+    {
+        "query_text": "A 32-year-old Male patient recently diagnosed with Atrium; Fibrillation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06402851",
+        "patient_filters": {
+            "age": 32,
+            "sex": "Male",
+            "condition": "Atrium; Fibrillation"
+        }
+    },
+    {
+        "query_text": "A 79-year-old Female patient recently diagnosed with Neurological Diseases or Conditions is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03777267",
+        "patient_filters": {
+            "age": 79,
+            "sex": "Female",
+            "condition": "Neurological Diseases or Conditions"
+        }
+    },
+    {
+        "query_text": "A 35-year-old Female patient recently diagnosed with Recurrent or Refractory Systemic Lupus Erythematosus is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07339540",
+        "patient_filters": {
+            "age": 35,
+            "sex": "Female",
+            "condition": "Recurrent or Refractory Systemic Lupus Erythematosus"
+        }
+    },
+    {
+        "query_text": "A 54-year-old Female patient recently diagnosed with Metastatic Cancers is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07236021",
+        "patient_filters": {
+            "age": 54,
+            "sex": "Female",
+            "condition": "Metastatic Cancers"
+        }
+    },
+    {
+        "query_text": "A 48-year-old Male patient recently diagnosed with Acute Lung Injury/Acute Respiratory Distress Syndrome (ARDS) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06805409",
+        "patient_filters": {
+            "age": 48,
+            "sex": "Male",
+            "condition": "Acute Lung Injury/Acute Respiratory Distress Syndrome (ARDS)"
+        }
+    },
+    {
+        "query_text": "A 71-year-old Female patient recently diagnosed with Radiofrequency Ablation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06791915",
+        "patient_filters": {
+            "age": 71,
+            "sex": "Female",
+            "condition": "Radiofrequency Ablation"
+        }
+    },
+    {
+        "query_text": "A 27-year-old FEMALE patient recently diagnosed with Systemic Lupus Erthematosus (SLE) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07225543",
+        "patient_filters": {
+            "age": 27,
+            "sex": "FEMALE",
+            "condition": "Systemic Lupus Erthematosus (SLE)"
+        }
+    },
+    {
+        "query_text": "A 99-year-old Female patient recently diagnosed with Renal Artery Stenosis is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06822205",
+        "patient_filters": {
+            "age": 99,
+            "sex": "Female",
+            "condition": "Renal Artery Stenosis"
+        }
+    },
+    {
+        "query_text": "A 52-year-old Male patient recently diagnosed with Primary Ciliary Dyskinesia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03606200",
+        "patient_filters": {
+            "age": 52,
+            "sex": "Male",
+            "condition": "Primary Ciliary Dyskinesia"
+        }
+    },
+    {
+        "query_text": "A 86-year-old Male patient recently diagnosed with Analgesia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06205875",
+        "patient_filters": {
+            "age": 86,
+            "sex": "Male",
+            "condition": "Analgesia"
+        }
+    },
+    {
+        "query_text": "A 88-year-old Female patient recently diagnosed with Carbon Dioxide is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04445909",
+        "patient_filters": {
+            "age": 88,
+            "sex": "Female",
+            "condition": "Carbon Dioxide"
+        }
+    },
+    {
+        "query_text": "A 73-year-old Female patient recently diagnosed with Overweight or Obesity is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07075341",
+        "patient_filters": {
+            "age": 73,
+            "sex": "Female",
+            "condition": "Overweight or Obesity"
+        }
+    },
+    {
+        "query_text": "A 61-year-old Male patient recently diagnosed with Amyloid Cardiomyopathy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06634108",
+        "patient_filters": {
+            "age": 61,
+            "sex": "Male",
+            "condition": "Amyloid Cardiomyopathy"
+        }
+    },
+    {
+        "query_text": "A 36-year-old FEMALE patient recently diagnosed with Pre-Eclampsia; Complicating Pregnancy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05679206",
+        "patient_filters": {
+            "age": 36,
+            "sex": "FEMALE",
+            "condition": "Pre-Eclampsia; Complicating Pregnancy"
+        }
+    },
+    {
+        "query_text": "A 32-year-old Female patient recently diagnosed with Vasovagal Syncope is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06166277",
+        "patient_filters": {
+            "age": 32,
+            "sex": "Female",
+            "condition": "Vasovagal Syncope"
+        }
+    },
+    {
+        "query_text": "A 18-year-old Male patient recently diagnosed with Undiagnosed Diseases is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT02543996",
+        "patient_filters": {
+            "age": 18,
+            "sex": "Male",
+            "condition": "Undiagnosed Diseases"
+        }
+    },
+    {
+        "query_text": "A 20-year-old Female patient recently diagnosed with Blood Pressure Control is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07208669",
+        "patient_filters": {
+            "age": 20,
+            "sex": "Female",
+            "condition": "Blood Pressure Control"
+        }
+    },
+    {
+        "query_text": "A 68-year-old Male patient recently diagnosed with Human Immunodeficiency Virus (HIV) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07030920",
+        "patient_filters": {
+            "age": 68,
+            "sex": "Male",
+            "condition": "Human Immunodeficiency Virus (HIV)"
+        }
+    },
+    {
+        "query_text": "A 0-year-old Male patient recently diagnosed with Tachyarrhythmia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06382207",
+        "patient_filters": {
+            "age": 0,
+            "sex": "Male",
+            "condition": "Tachyarrhythmia"
+        }
+    },
+    {
+        "query_text": "A 24-year-old Male patient recently diagnosed with Pulmonary Arterial Hypertension is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06846554",
+        "patient_filters": {
+            "age": 24,
+            "sex": "Male",
+            "condition": "Pulmonary Arterial Hypertension"
+        }
+    },
+    {
+        "query_text": "A 42-year-old Male patient recently diagnosed with CBD is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07069478",
+        "patient_filters": {
+            "age": 42,
+            "sex": "Male",
+            "condition": "CBD"
+        }
+    },
+    {
+        "query_text": "A 38-year-old Male patient recently diagnosed with Chronic Kidney Disease Requiring Chronic Dialysis is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05266092",
+        "patient_filters": {
+            "age": 38,
+            "sex": "Male",
+            "condition": "Chronic Kidney Disease Requiring Chronic Dialysis"
+        }
+    },
+    {
+        "query_text": "A 40-year-old Male patient recently diagnosed with Cerebral Arteriovenous Malformations is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03676868",
+        "patient_filters": {
+            "age": 40,
+            "sex": "Male",
+            "condition": "Cerebral Arteriovenous Malformations"
+        }
+    },
+    {
+        "query_text": "A 53-year-old Male patient recently diagnosed with Eye Diseases Hereditary is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT02435940",
+        "patient_filters": {
+            "age": 53,
+            "sex": "Male",
+            "condition": "Eye Diseases Hereditary"
+        }
+    },
+    {
+        "query_text": "A 29-year-old Female patient recently diagnosed with Catheter-based Ablation of Atrial Fibrillation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03718364",
+        "patient_filters": {
+            "age": 29,
+            "sex": "Female",
+            "condition": "Catheter-based Ablation of Atrial Fibrillation"
+        }
+    },
+    {
+        "query_text": "A 69-year-old Female patient recently diagnosed with Ulcer Venous is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07607106",
+        "patient_filters": {
+            "age": 69,
+            "sex": "Female",
+            "condition": "Ulcer Venous"
+        }
+    },
+    {
+        "query_text": "A 65-year-old Female patient recently diagnosed with Chronic Myeloproliferative Disorders is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT01137643",
+        "patient_filters": {
+            "age": 65,
+            "sex": "Female",
+            "condition": "Chronic Myeloproliferative Disorders"
+        }
+    },
+    {
+        "query_text": "A 31-year-old Male patient recently diagnosed with Beh\u00e7et's Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06145893",
+        "patient_filters": {
+            "age": 31,
+            "sex": "Male",
+            "condition": "Beh\u00e7et's Disease"
+        }
+    },
+    {
+        "query_text": "A 10-year-old Male patient recently diagnosed with Adolescent Idiopathic Scoliosis is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05924347",
+        "patient_filters": {
+            "age": 10,
+            "sex": "Male",
+            "condition": "Adolescent Idiopathic Scoliosis"
+        }
+    },
+    {
+        "query_text": "A 52-year-old Female patient recently diagnosed with Heart Failure With Reduced Ejection Fraction; Hypertension is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07626879",
+        "patient_filters": {
+            "age": 52,
+            "sex": "Female",
+            "condition": "Heart Failure With Reduced Ejection Fraction; Hypertension"
+        }
+    },
+    {
+        "query_text": "A 20-year-old Male patient recently diagnosed with Bleeding Disorders is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07083583",
+        "patient_filters": {
+            "age": 20,
+            "sex": "Male",
+            "condition": "Bleeding Disorders"
+        }
+    },
+    {
+        "query_text": "A 69-year-old Female patient recently diagnosed with Shock Circulatory is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06320509",
+        "patient_filters": {
+            "age": 69,
+            "sex": "Female",
+            "condition": "Shock Circulatory"
+        }
+    },
+    {
+        "query_text": "A 9-year-old Male patient recently diagnosed with Pediatric Out-of-Hospital Cardiac Arrest is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05166343",
+        "patient_filters": {
+            "age": 9,
+            "sex": "Male",
+            "condition": "Pediatric Out-of-Hospital Cardiac Arrest"
+        }
+    },
+    {
+        "query_text": "A 18-year-old Female patient recently diagnosed with Adolescent Behavior is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07265453",
+        "patient_filters": {
+            "age": 18,
+            "sex": "Female",
+            "condition": "Adolescent Behavior"
+        }
+    },
+    {
+        "query_text": "A 82-year-old FEMALE patient recently diagnosed with Pre-Gestational Diabetes is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05909046",
+        "patient_filters": {
+            "age": 82,
+            "sex": "FEMALE",
+            "condition": "Pre-Gestational Diabetes"
+        }
+    },
+    {
+        "query_text": "A 5-year-old Female patient recently diagnosed with Atrial Septal Defect (ASD) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06631534",
+        "patient_filters": {
+            "age": 5,
+            "sex": "Female",
+            "condition": "Atrial Septal Defect (ASD)"
+        }
+    },
+    {
+        "query_text": "A 51-year-old Female patient recently diagnosed with Lymphoma is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05346809",
+        "patient_filters": {
+            "age": 51,
+            "sex": "Female",
+            "condition": "Lymphoma"
+        }
+    },
+    {
+        "query_text": "A 37-year-old Female patient recently diagnosed with Inherited Cardiac Conditions is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05158738",
+        "patient_filters": {
+            "age": 37,
+            "sex": "Female",
+            "condition": "Inherited Cardiac Conditions"
+        }
+    },
+    {
+        "query_text": "A 32-year-old Male patient recently diagnosed with Catheter Related Complication is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06635551",
+        "patient_filters": {
+            "age": 32,
+            "sex": "Male",
+            "condition": "Catheter Related Complication"
+        }
+    },
+    {
+        "query_text": "A 42-year-old Male patient recently diagnosed with Carotid Artery Stenosis Symptomatic is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07556887",
+        "patient_filters": {
+            "age": 42,
+            "sex": "Male",
+            "condition": "Carotid Artery Stenosis Symptomatic"
+        }
+    },
+    {
+        "query_text": "A 84-year-old Male patient recently diagnosed with Complex Abdominal Aortic Aneurysm is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT02089607",
+        "patient_filters": {
+            "age": 84,
+            "sex": "Male",
+            "condition": "Complex Abdominal Aortic Aneurysm"
+        }
+    },
+    {
+        "query_text": "A 64-year-old Female patient recently diagnosed with Mature B-Cell Neoplasm is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05544019",
+        "patient_filters": {
+            "age": 64,
+            "sex": "Female",
+            "condition": "Mature B-Cell Neoplasm"
+        }
+    },
+    {
+        "query_text": "A 84-year-old Male patient recently diagnosed with Asymptomatic Atrial Fibrillation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07058831",
+        "patient_filters": {
+            "age": 84,
+            "sex": "Male",
+            "condition": "Asymptomatic Atrial Fibrillation"
+        }
+    },
+    {
+        "query_text": "A 40-year-old Female patient recently diagnosed with Arteriovenous Fistula is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06527963",
+        "patient_filters": {
+            "age": 40,
+            "sex": "Female",
+            "condition": "Arteriovenous Fistula"
+        }
+    },
+    {
+        "query_text": "A 34-year-old Male patient recently diagnosed with Infective Endocarditis (IE) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07511673",
+        "patient_filters": {
+            "age": 34,
+            "sex": "Male",
+            "condition": "Infective Endocarditis (IE)"
+        }
+    },
+    {
+        "query_text": "A 93-year-old Female patient recently diagnosed with Respiratory Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05780099",
+        "patient_filters": {
+            "age": 93,
+            "sex": "Female",
+            "condition": "Respiratory Disease"
+        }
+    },
+    {
+        "query_text": "A 25-year-old Male patient recently diagnosed with Waldenstrom Macroglobulinemia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06561347",
+        "patient_filters": {
+            "age": 25,
+            "sex": "Male",
+            "condition": "Waldenstrom Macroglobulinemia"
+        }
+    },
+    {
+        "query_text": "A 22-year-old Female patient recently diagnosed with Chronic Kidney Disease and Hypertension is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07222917",
+        "patient_filters": {
+            "age": 22,
+            "sex": "Female",
+            "condition": "Chronic Kidney Disease and Hypertension"
+        }
+    },
+    {
+        "query_text": "A 67-year-old Male patient recently diagnosed with Myocardial Stunning is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04448639",
+        "patient_filters": {
+            "age": 67,
+            "sex": "Male",
+            "condition": "Myocardial Stunning"
+        }
+    },
+    {
+        "query_text": "A 89-year-old Male patient recently diagnosed with Intravenous is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06498323",
+        "patient_filters": {
+            "age": 89,
+            "sex": "Male",
+            "condition": "Intravenous"
+        }
+    },
+    {
+        "query_text": "A 83-year-old Male patient recently diagnosed with Psychological Distress is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07424209",
+        "patient_filters": {
+            "age": 83,
+            "sex": "Male",
+            "condition": "Psychological Distress"
+        }
+    },
+    {
+        "query_text": "A 57-year-old Female patient recently diagnosed with Zhejiang University is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07381803",
+        "patient_filters": {
+            "age": 57,
+            "sex": "Female",
+            "condition": "Zhejiang University"
+        }
+    },
+    {
+        "query_text": "A 54-year-old Male patient recently diagnosed with Mild to Moderate Hypertension is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05530512",
+        "patient_filters": {
+            "age": 54,
+            "sex": "Male",
+            "condition": "Mild to Moderate Hypertension"
+        }
+    },
+    {
+        "query_text": "A 31-year-old Male patient recently diagnosed with Ischemia Stroke is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07516522",
+        "patient_filters": {
+            "age": 31,
+            "sex": "Male",
+            "condition": "Ischemia Stroke"
+        }
+    },
+    {
+        "query_text": "A 96-year-old Male patient recently diagnosed with Healthy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT01399385",
+        "patient_filters": {
+            "age": 96,
+            "sex": "Male",
+            "condition": "Healthy"
+        }
+    },
+    {
+        "query_text": "A 79-year-old Female patient recently diagnosed with Endothelial Dysfunction is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05812755",
+        "patient_filters": {
+            "age": 79,
+            "sex": "Female",
+            "condition": "Endothelial Dysfunction"
+        }
+    },
+    {
+        "query_text": "A 74-year-old Male patient recently diagnosed with Deep Venous Thromboses is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07243080",
+        "patient_filters": {
+            "age": 74,
+            "sex": "Male",
+            "condition": "Deep Venous Thromboses"
+        }
+    },
+    {
+        "query_text": "A 50-year-old Male patient recently diagnosed with Anticoagulants and Bleeding Disorders is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07183605",
+        "patient_filters": {
+            "age": 50,
+            "sex": "Male",
+            "condition": "Anticoagulants and Bleeding Disorders"
+        }
+    },
+    {
+        "query_text": "A 63-year-old Female patient recently diagnosed with Neuro ICU is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07324421",
+        "patient_filters": {
+            "age": 63,
+            "sex": "Female",
+            "condition": "Neuro ICU"
+        }
+    },
+    {
+        "query_text": "A 49-year-old Female patient recently diagnosed with Aortic Valve is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03139786",
+        "patient_filters": {
+            "age": 49,
+            "sex": "Female",
+            "condition": "Aortic Valve"
+        }
+    },
+    {
+        "query_text": "A 43-year-old Female patient recently diagnosed with Active Cancer and Symptomatic or Incidental Pulmonary Embolism Without HESTIA Criteria is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07315347",
+        "patient_filters": {
+            "age": 43,
+            "sex": "Female",
+            "condition": "Active Cancer and Symptomatic or Incidental Pulmonary Embolism Without HESTIA Criteria"
+        }
+    },
+    {
+        "query_text": "A 51-year-old Female patient recently diagnosed with Genetic Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06898307",
+        "patient_filters": {
+            "age": 51,
+            "sex": "Female",
+            "condition": "Genetic Disease"
+        }
+    },
+    {
+        "query_text": "A 58-year-old Female patient recently diagnosed with Venous Embolism of Lower Extremities (Diagnosis) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07335341",
+        "patient_filters": {
+            "age": 58,
+            "sex": "Female",
+            "condition": "Venous Embolism of Lower Extremities (Diagnosis)"
+        }
+    },
+    {
+        "query_text": "A 63-year-old Female patient recently diagnosed with Haemorrhoid is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05959577",
+        "patient_filters": {
+            "age": 63,
+            "sex": "Female",
+            "condition": "Haemorrhoid"
+        }
+    },
+    {
+        "query_text": "A 74-year-old Female patient recently diagnosed with Syncope is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03360227",
+        "patient_filters": {
+            "age": 74,
+            "sex": "Female",
+            "condition": "Syncope"
+        }
+    },
+    {
+        "query_text": "A 31-year-old Male patient recently diagnosed with Hereditary Hemorrhagic Telangiectasia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06259292",
+        "patient_filters": {
+            "age": 31,
+            "sex": "Male",
+            "condition": "Hereditary Hemorrhagic Telangiectasia"
+        }
+    },
+    {
+        "query_text": "A 64-year-old Male patient recently diagnosed with Sudden Cardiac Arrest is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06804499",
+        "patient_filters": {
+            "age": 64,
+            "sex": "Male",
+            "condition": "Sudden Cardiac Arrest"
+        }
+    },
+    {
+        "query_text": "A 78-year-old Male patient recently diagnosed with Diabetic Neuropathy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07488104",
+        "patient_filters": {
+            "age": 78,
+            "sex": "Male",
+            "condition": "Diabetic Neuropathy"
+        }
+    },
+    {
+        "query_text": "A 42-year-old Female patient recently diagnosed with Surgery is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07362303",
+        "patient_filters": {
+            "age": 42,
+            "sex": "Female",
+            "condition": "Surgery"
+        }
+    },
+    {
+        "query_text": "A 42-year-old Male patient recently diagnosed with Diabetic Foot Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07338773",
+        "patient_filters": {
+            "age": 42,
+            "sex": "Male",
+            "condition": "Diabetic Foot Disease"
+        }
+    },
+    {
+        "query_text": "A 33-year-old Female patient recently diagnosed with Tricuspid Valve Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03546231",
+        "patient_filters": {
+            "age": 33,
+            "sex": "Female",
+            "condition": "Tricuspid Valve Disease"
+        }
+    },
+    {
+        "query_text": "A 44-year-old Male patient recently diagnosed with Cirrhotic Cardiomyopathy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06095466",
+        "patient_filters": {
+            "age": 44,
+            "sex": "Male",
+            "condition": "Cirrhotic Cardiomyopathy"
+        }
+    },
+    {
+        "query_text": "A 51-year-old Female patient recently diagnosed with Afib is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07087587",
+        "patient_filters": {
+            "age": 51,
+            "sex": "Female",
+            "condition": "Afib"
+        }
+    },
+    {
+        "query_text": "A 39-year-old Female patient recently diagnosed with Behavior is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07329452",
+        "patient_filters": {
+            "age": 39,
+            "sex": "Female",
+            "condition": "Behavior"
+        }
+    },
+    {
+        "query_text": "A 97-year-old Female patient recently diagnosed with Vascular Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06899113",
+        "patient_filters": {
+            "age": 97,
+            "sex": "Female",
+            "condition": "Vascular Disease"
+        }
+    },
+    {
+        "query_text": "A 55-year-old Female patient recently diagnosed with ST-segment Elevation Myocardial Infarction (STEMI) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03539133",
+        "patient_filters": {
+            "age": 55,
+            "sex": "Female",
+            "condition": "ST-segment Elevation Myocardial Infarction (STEMI)"
+        }
+    },
+    {
+        "query_text": "A 31-year-old Female patient recently diagnosed with HDL is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06190834",
+        "patient_filters": {
+            "age": 31,
+            "sex": "Female",
+            "condition": "HDL"
+        }
+    },
+    {
+        "query_text": "A 35-year-old Male patient recently diagnosed with Valve Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07058935",
+        "patient_filters": {
+            "age": 35,
+            "sex": "Male",
+            "condition": "Valve Disease"
+        }
+    },
+    {
+        "query_text": "A 60-year-old Male patient recently diagnosed with Cardiac Failure is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07415447",
+        "patient_filters": {
+            "age": 60,
+            "sex": "Male",
+            "condition": "Cardiac Failure"
+        }
+    },
+    {
+        "query_text": "A 96-year-old Male patient recently diagnosed with Brain Cancer is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05366881",
+        "patient_filters": {
+            "age": 96,
+            "sex": "Male",
+            "condition": "Brain Cancer"
+        }
+    },
+    {
+        "query_text": "A 80-year-old Female patient recently diagnosed with Radiotracer is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04546126",
+        "patient_filters": {
+            "age": 80,
+            "sex": "Female",
+            "condition": "Radiotracer"
+        }
+    },
+    {
+        "query_text": "A 29-year-old Male patient recently diagnosed with CABG Graft Integrity is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07485738",
+        "patient_filters": {
+            "age": 29,
+            "sex": "Male",
+            "condition": "CABG Graft Integrity"
+        }
+    },
+    {
+        "query_text": "A 9-year-old Male patient recently diagnosed with Moya Moya Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06880341",
+        "patient_filters": {
+            "age": 9,
+            "sex": "Male",
+            "condition": "Moya Moya Disease"
+        }
+    },
+    {
+        "query_text": "A 40-year-old Female patient recently diagnosed with Type II Diabetes is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05708859",
+        "patient_filters": {
+            "age": 40,
+            "sex": "Female",
+            "condition": "Type II Diabetes"
+        }
+    },
+    {
+        "query_text": "A 48-year-old Female patient recently diagnosed with Subarachnoid Haemorrhage From Cerebral Aneurism Rupture is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06374693",
+        "patient_filters": {
+            "age": 48,
+            "sex": "Female",
+            "condition": "Subarachnoid Haemorrhage From Cerebral Aneurism Rupture"
+        }
+    },
+    {
+        "query_text": "A 72-year-old Male patient recently diagnosed with Subarachnoid Hemorrhage is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04557618",
+        "patient_filters": {
+            "age": 72,
+            "sex": "Male",
+            "condition": "Subarachnoid Hemorrhage"
+        }
+    },
+    {
+        "query_text": "A 18-year-old Female patient recently diagnosed with Glioblastoma is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05683808",
+        "patient_filters": {
+            "age": 18,
+            "sex": "Female",
+            "condition": "Glioblastoma"
+        }
+    },
+    {
+        "query_text": "A 18-year-old Female patient recently diagnosed with B-cell Malignancy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05006716",
+        "patient_filters": {
+            "age": 18,
+            "sex": "Female",
+            "condition": "B-cell Malignancy"
+        }
+    },
+    {
+        "query_text": "A 61-year-old Female patient recently diagnosed with Intra Cerebral Hemorrhage is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03990558",
+        "patient_filters": {
+            "age": 61,
+            "sex": "Female",
+            "condition": "Intra Cerebral Hemorrhage"
+        }
+    },
+    {
+        "query_text": "A 13-year-old Female patient recently diagnosed with Primary Graft Dysfunction is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT00552357",
+        "patient_filters": {
+            "age": 13,
+            "sex": "Female",
+            "condition": "Primary Graft Dysfunction"
+        }
+    },
+    {
+        "query_text": "A 42-year-old FEMALE patient recently diagnosed with Gestational Diabetes Mellitus in Pregnancy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07551011",
+        "patient_filters": {
+            "age": 42,
+            "sex": "FEMALE",
+            "condition": "Gestational Diabetes Mellitus in Pregnancy"
+        }
+    },
+    {
+        "query_text": "A 78-year-old Male patient recently diagnosed with Supine Hypertension is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03312556",
+        "patient_filters": {
+            "age": 78,
+            "sex": "Male",
+            "condition": "Supine Hypertension"
+        }
+    },
+    {
+        "query_text": "A 70-year-old Male patient recently diagnosed with Cardiorenal Syndrome is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07167368",
+        "patient_filters": {
+            "age": 70,
+            "sex": "Male",
+            "condition": "Cardiorenal Syndrome"
+        }
+    },
+    {
+        "query_text": "A 37-year-old Female patient recently diagnosed with Pulmonary Embolism (PE) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07519876",
+        "patient_filters": {
+            "age": 37,
+            "sex": "Female",
+            "condition": "Pulmonary Embolism (PE)"
+        }
+    },
+    {
+        "query_text": "A 84-year-old Female patient recently diagnosed with Trans Catheter Aortic Valve is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT02023060",
+        "patient_filters": {
+            "age": 84,
+            "sex": "Female",
+            "condition": "Trans Catheter Aortic Valve"
+        }
+    },
+    {
+        "query_text": "A 59-year-old Male patient recently diagnosed with Premature Ventricular Contraction (PVC) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03218137",
+        "patient_filters": {
+            "age": 59,
+            "sex": "Male",
+            "condition": "Premature Ventricular Contraction (PVC)"
+        }
+    },
+    {
+        "query_text": "A 74-year-old Female patient recently diagnosed with B-Cell Non-Hodgkin Lymphoma is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06052826",
+        "patient_filters": {
+            "age": 74,
+            "sex": "Female",
+            "condition": "B-Cell Non-Hodgkin Lymphoma"
+        }
+    },
+    {
+        "query_text": "A 51-year-old FEMALE patient recently diagnosed with Menopause-related Hot Flashes is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07077395",
+        "patient_filters": {
+            "age": 51,
+            "sex": "FEMALE",
+            "condition": "Menopause-related Hot Flashes"
+        }
+    },
+    {
+        "query_text": "A 73-year-old Male patient recently diagnosed with Cancer (Colon Cancer is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03711110",
+        "patient_filters": {
+            "age": 73,
+            "sex": "Male",
+            "condition": "Cancer (Colon Cancer"
+        }
+    },
+    {
+        "query_text": "A 42-year-old Male patient recently diagnosed with Heart Rate Variability is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06562478",
+        "patient_filters": {
+            "age": 42,
+            "sex": "Male",
+            "condition": "Heart Rate Variability"
+        }
+    },
+    {
+        "query_text": "A 71-year-old Male patient recently diagnosed with Cardioversion is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06556667",
+        "patient_filters": {
+            "age": 71,
+            "sex": "Male",
+            "condition": "Cardioversion"
+        }
+    },
+    {
+        "query_text": "A 25-year-old Female patient recently diagnosed with ESRD (End-Stage Renal Disease) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07656168",
+        "patient_filters": {
+            "age": 25,
+            "sex": "Female",
+            "condition": "ESRD (End-Stage Renal Disease)"
+        }
+    },
+    {
+        "query_text": "A 48-year-old Female patient recently diagnosed with Basilar Artery Occlusion is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05320263",
+        "patient_filters": {
+            "age": 48,
+            "sex": "Female",
+            "condition": "Basilar Artery Occlusion"
+        }
+    },
+    {
+        "query_text": "A 22-year-old Male patient recently diagnosed with Bicuspid is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04645862",
+        "patient_filters": {
+            "age": 22,
+            "sex": "Male",
+            "condition": "Bicuspid"
+        }
+    },
+    {
+        "query_text": "A 75-year-old Male patient recently diagnosed with Venous Thromboembolism is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07196020",
+        "patient_filters": {
+            "age": 75,
+            "sex": "Male",
+            "condition": "Venous Thromboembolism"
+        }
+    },
+    {
+        "query_text": "A 59-year-old Female patient recently diagnosed with Autonomic Failure is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05489575",
+        "patient_filters": {
+            "age": 59,
+            "sex": "Female",
+            "condition": "Autonomic Failure"
+        }
+    },
+    {
+        "query_text": "A 11-year-old Female patient recently diagnosed with Coagulopathy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05874843",
+        "patient_filters": {
+            "age": 11,
+            "sex": "Female",
+            "condition": "Coagulopathy"
+        }
+    },
+    {
+        "query_text": "A 64-year-old Male patient recently diagnosed with Left Branch Bundle Block is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06601322",
+        "patient_filters": {
+            "age": 64,
+            "sex": "Male",
+            "condition": "Left Branch Bundle Block"
+        }
+    },
+    {
+        "query_text": "A 64-year-old Male patient recently diagnosed with Hypoxemia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06361420",
+        "patient_filters": {
+            "age": 64,
+            "sex": "Male",
+            "condition": "Hypoxemia"
+        }
+    },
+    {
+        "query_text": "A 25-year-old FEMALE patient recently diagnosed with Cardiovascular System Diseases (&Amp; [Cardiac]) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07061093",
+        "patient_filters": {
+            "age": 25,
+            "sex": "FEMALE",
+            "condition": "Cardiovascular System Diseases (&Amp; [Cardiac])"
+        }
+    },
+    {
+        "query_text": "A 91-year-old Female patient recently diagnosed with Sacubitril/Valsartan is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07192341",
+        "patient_filters": {
+            "age": 91,
+            "sex": "Female",
+            "condition": "Sacubitril/Valsartan"
+        }
+    },
+    {
+        "query_text": "A 40-year-old Male patient recently diagnosed with Severe Symptomatic Aortic Stenosis (Defined as New York Heart Association (NYHA) Class \u2265 II) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07343674",
+        "patient_filters": {
+            "age": 40,
+            "sex": "Male",
+            "condition": "Severe Symptomatic Aortic Stenosis (Defined as New York Heart Association (NYHA) Class \u2265 II)"
+        }
+    },
+    {
+        "query_text": "A 67-year-old Female patient recently diagnosed with Chronic Stable Angina Pectoris is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03789552",
+        "patient_filters": {
+            "age": 67,
+            "sex": "Female",
+            "condition": "Chronic Stable Angina Pectoris"
+        }
+    },
+    {
+        "query_text": "A 91-year-old Male patient recently diagnosed with Recurrent B-Cell Non-Hodgkin Lymphoma is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07609030",
+        "patient_filters": {
+            "age": 91,
+            "sex": "Male",
+            "condition": "Recurrent B-Cell Non-Hodgkin Lymphoma"
+        }
+    },
+    {
+        "query_text": "A 50-year-old Female patient recently diagnosed with Role of Frailty in COPD is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05922202",
+        "patient_filters": {
+            "age": 50,
+            "sex": "Female",
+            "condition": "Role of Frailty in COPD"
+        }
+    },
+    {
+        "query_text": "A 20-year-old FEMALE patient recently diagnosed with Postpartum Preeclampsia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05309460",
+        "patient_filters": {
+            "age": 20,
+            "sex": "FEMALE",
+            "condition": "Postpartum Preeclampsia"
+        }
+    },
+    {
+        "query_text": "A 34-year-old Male patient recently diagnosed with Stable Angina is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06400290",
+        "patient_filters": {
+            "age": 34,
+            "sex": "Male",
+            "condition": "Stable Angina"
+        }
+    },
+    {
+        "query_text": "A 79-year-old Female patient recently diagnosed with Bleeding is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06655376",
+        "patient_filters": {
+            "age": 79,
+            "sex": "Female",
+            "condition": "Bleeding"
+        }
+    },
+    {
+        "query_text": "A 97-year-old Female patient recently diagnosed with Age-related Macular Degeneration is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03752840",
+        "patient_filters": {
+            "age": 97,
+            "sex": "Female",
+            "condition": "Age-related Macular Degeneration"
+        }
+    },
+    {
+        "query_text": "A 31-year-old Male patient recently diagnosed with Ischemic Heart Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06145035",
+        "patient_filters": {
+            "age": 31,
+            "sex": "Male",
+            "condition": "Ischemic Heart Disease"
+        }
+    },
+    {
+        "query_text": "A 64-year-old Female patient recently diagnosed with Heart Transplant is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06625073",
+        "patient_filters": {
+            "age": 64,
+            "sex": "Female",
+            "condition": "Heart Transplant"
+        }
+    },
+    {
+        "query_text": "A 73-year-old Female patient recently diagnosed with Critical Ischemia Limb is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06238050",
+        "patient_filters": {
+            "age": 73,
+            "sex": "Female",
+            "condition": "Critical Ischemia Limb"
+        }
+    },
+    {
+        "query_text": "A 49-year-old Male patient recently diagnosed with Complex Aortic Aneurysms is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT02050113",
+        "patient_filters": {
+            "age": 49,
+            "sex": "Male",
+            "condition": "Complex Aortic Aneurysms"
+        }
+    },
+    {
+        "query_text": "A 82-year-old Male patient recently diagnosed with Valvular Heart Disease Stenosis and Regurgitation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07099417",
+        "patient_filters": {
+            "age": 82,
+            "sex": "Male",
+            "condition": "Valvular Heart Disease Stenosis and Regurgitation"
+        }
+    },
+    {
+        "query_text": "A 59-year-old Female patient recently diagnosed with Diabetes is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04735835",
+        "patient_filters": {
+            "age": 59,
+            "sex": "Female",
+            "condition": "Diabetes"
+        }
+    },
+    {
+        "query_text": "A 52-year-old Female patient recently diagnosed with Giant Cell Arteritis (GCA) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07552636",
+        "patient_filters": {
+            "age": 52,
+            "sex": "Female",
+            "condition": "Giant Cell Arteritis (GCA)"
+        }
+    },
+    {
+        "query_text": "A 4-year-old Male patient recently diagnosed with Cardiotoxicity is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07382141",
+        "patient_filters": {
+            "age": 4,
+            "sex": "Male",
+            "condition": "Cardiotoxicity"
+        }
+    },
+    {
+        "query_text": "A 45-year-old Female patient recently diagnosed with Waldenstrom's Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04893564",
+        "patient_filters": {
+            "age": 45,
+            "sex": "Female",
+            "condition": "Waldenstrom's Disease"
+        }
+    },
+    {
+        "query_text": "A 97-year-old Female patient recently diagnosed with Relapsed Refractory Multiple Myeloma (RRMM) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05730036",
+        "patient_filters": {
+            "age": 97,
+            "sex": "Female",
+            "condition": "Relapsed Refractory Multiple Myeloma (RRMM)"
+        }
+    },
+    {
+        "query_text": "A 46-year-old Female patient recently diagnosed with Colorectal Cancer is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05174286",
+        "patient_filters": {
+            "age": 46,
+            "sex": "Female",
+            "condition": "Colorectal Cancer"
+        }
+    },
+    {
+        "query_text": "A 62-year-old Female patient recently diagnosed with Systemic Arterial Hypertension is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07596966",
+        "patient_filters": {
+            "age": 62,
+            "sex": "Female",
+            "condition": "Systemic Arterial Hypertension"
+        }
+    },
+    {
+        "query_text": "A 48-year-old Female patient recently diagnosed with Anarthria is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05724173",
+        "patient_filters": {
+            "age": 48,
+            "sex": "Female",
+            "condition": "Anarthria"
+        }
+    },
+    {
+        "query_text": "A 55-year-old Female patient recently diagnosed with Mitochondrial Disorders is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT01694940",
+        "patient_filters": {
+            "age": 55,
+            "sex": "Female",
+            "condition": "Mitochondrial Disorders"
+        }
+    },
+    {
+        "query_text": "A 53-year-old Female patient recently diagnosed with Out-of-hospital Cardiac Arrest is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05142124",
+        "patient_filters": {
+            "age": 53,
+            "sex": "Female",
+            "condition": "Out-of-hospital Cardiac Arrest"
+        }
+    },
+    {
+        "query_text": "A 25-year-old Female patient recently diagnosed with Ventricular Arrythmia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05964660",
+        "patient_filters": {
+            "age": 25,
+            "sex": "Female",
+            "condition": "Ventricular Arrythmia"
+        }
+    },
+    {
+        "query_text": "A 79-year-old Male patient recently diagnosed with Diuretics Drug Reactions is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06630923",
+        "patient_filters": {
+            "age": 79,
+            "sex": "Male",
+            "condition": "Diuretics Drug Reactions"
+        }
+    },
+    {
+        "query_text": "A 24-year-old Male patient recently diagnosed with Myeloma Multiple is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05932680",
+        "patient_filters": {
+            "age": 24,
+            "sex": "Male",
+            "condition": "Myeloma Multiple"
+        }
+    },
+    {
+        "query_text": "A 49-year-old Male patient recently diagnosed with Hematological Malignancies is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04634552",
+        "patient_filters": {
+            "age": 49,
+            "sex": "Male",
+            "condition": "Hematological Malignancies"
+        }
+    },
+    {
+        "query_text": "A 78-year-old Female patient recently diagnosed with Myeloproliferative Neoplasm is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07119970",
+        "patient_filters": {
+            "age": 78,
+            "sex": "Female",
+            "condition": "Myeloproliferative Neoplasm"
+        }
+    },
+    {
+        "query_text": "A 47-year-old Male patient recently diagnosed with Chronic Inflammatory Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04334031",
+        "patient_filters": {
+            "age": 47,
+            "sex": "Male",
+            "condition": "Chronic Inflammatory Disease"
+        }
+    },
+    {
+        "query_text": "A 18-year-old Female patient recently diagnosed with Venous Malformation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06788314",
+        "patient_filters": {
+            "age": 18,
+            "sex": "Female",
+            "condition": "Venous Malformation"
+        }
+    },
+    {
+        "query_text": "A 45-year-old Female patient recently diagnosed with Ventricular Arrhythmia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07020702",
+        "patient_filters": {
+            "age": 45,
+            "sex": "Female",
+            "condition": "Ventricular Arrhythmia"
+        }
+    },
+    {
+        "query_text": "A 0-year-old Male patient recently diagnosed with Hypoxic-Ischaemic Encephalopathy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06746532",
+        "patient_filters": {
+            "age": 0,
+            "sex": "Male",
+            "condition": "Hypoxic-Ischaemic Encephalopathy"
+        }
+    },
+    {
+        "query_text": "A 49-year-old FEMALE patient recently diagnosed with Postmenopausal is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07377383",
+        "patient_filters": {
+            "age": 49,
+            "sex": "FEMALE",
+            "condition": "Postmenopausal"
+        }
+    },
+    {
+        "query_text": "A 54-year-old Female patient recently diagnosed with Counterpulsation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04873687",
+        "patient_filters": {
+            "age": 54,
+            "sex": "Female",
+            "condition": "Counterpulsation"
+        }
+    },
+    {
+        "query_text": "A 26-year-old Male patient recently diagnosed with Refractory or Relapsed Multiple Myeloma is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06952478",
+        "patient_filters": {
+            "age": 26,
+            "sex": "Male",
+            "condition": "Refractory or Relapsed Multiple Myeloma"
+        }
+    },
+    {
+        "query_text": "A 36-year-old Male patient recently diagnosed with Germ Cell Tumor is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06866964",
+        "patient_filters": {
+            "age": 36,
+            "sex": "Male",
+            "condition": "Germ Cell Tumor"
+        }
+    },
+    {
+        "query_text": "A 71-year-old Female patient recently diagnosed with Cryptogenic Ischemic Stroke is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05387954",
+        "patient_filters": {
+            "age": 71,
+            "sex": "Female",
+            "condition": "Cryptogenic Ischemic Stroke"
+        }
+    },
+    {
+        "query_text": "A 88-year-old Male patient recently diagnosed with Affect and Exertion During and Post-exercise is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07105943",
+        "patient_filters": {
+            "age": 88,
+            "sex": "Male",
+            "condition": "Affect and Exertion During and Post-exercise"
+        }
+    },
+    {
+        "query_text": "A 29-year-old FEMALE patient recently diagnosed with Pregnancy-associated or Puerperium-associated Acute Stroke is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06527807",
+        "patient_filters": {
+            "age": 29,
+            "sex": "FEMALE",
+            "condition": "Pregnancy-associated or Puerperium-associated Acute Stroke"
+        }
+    },
+    {
+        "query_text": "A 49-year-old Male patient recently diagnosed with CAD - Coronary Artery Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07292909",
+        "patient_filters": {
+            "age": 49,
+            "sex": "Male",
+            "condition": "CAD - Coronary Artery Disease"
+        }
+    },
+    {
+        "query_text": "A 78-year-old Male patient recently diagnosed with ALS is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03698149",
+        "patient_filters": {
+            "age": 78,
+            "sex": "Male",
+            "condition": "ALS"
+        }
+    },
+    {
+        "query_text": "A 56-year-old Male patient recently diagnosed with Overweight is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07605169",
+        "patient_filters": {
+            "age": 56,
+            "sex": "Male",
+            "condition": "Overweight"
+        }
+    },
+    {
+        "query_text": "A 53-year-old Male patient recently diagnosed with Bariatric Surgery is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05166954",
+        "patient_filters": {
+            "age": 53,
+            "sex": "Male",
+            "condition": "Bariatric Surgery"
+        }
+    },
+    {
+        "query_text": "A 13-year-old Female patient recently diagnosed with Aortoiliac Aneurysm is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06946381",
+        "patient_filters": {
+            "age": 13,
+            "sex": "Female",
+            "condition": "Aortoiliac Aneurysm"
+        }
+    },
+    {
+        "query_text": "A 40-year-old Male patient recently diagnosed with Aortic Dissection Type B is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05874206",
+        "patient_filters": {
+            "age": 40,
+            "sex": "Male",
+            "condition": "Aortic Dissection Type B"
+        }
+    },
+    {
+        "query_text": "A 21-year-old Female patient recently diagnosed with Cardiovascular is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07491172",
+        "patient_filters": {
+            "age": 21,
+            "sex": "Female",
+            "condition": "Cardiovascular"
+        }
+    },
+    {
+        "query_text": "A 40-year-old Female patient recently diagnosed with Microvascular Coronary Dysfunction is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT02582021",
+        "patient_filters": {
+            "age": 40,
+            "sex": "Female",
+            "condition": "Microvascular Coronary Dysfunction"
+        }
+    },
+    {
+        "query_text": "A 61-year-old Male patient recently diagnosed with Intermittent Claudication is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05132439",
+        "patient_filters": {
+            "age": 61,
+            "sex": "Male",
+            "condition": "Intermittent Claudication"
+        }
+    },
+    {
+        "query_text": "A 40-year-old Male patient recently diagnosed with Brain Arteriovenous Malformation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07314047",
+        "patient_filters": {
+            "age": 40,
+            "sex": "Male",
+            "condition": "Brain Arteriovenous Malformation"
+        }
+    },
+    {
+        "query_text": "A 77-year-old Female patient recently diagnosed with Acute Heart Failure (AHF) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06993220",
+        "patient_filters": {
+            "age": 77,
+            "sex": "Female",
+            "condition": "Acute Heart Failure (AHF)"
+        }
+    },
+    {
+        "query_text": "A 19-year-old Male patient recently diagnosed with Athlete Heart is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05164328",
+        "patient_filters": {
+            "age": 19,
+            "sex": "Male",
+            "condition": "Athlete Heart"
+        }
+    },
+    {
+        "query_text": "A 55-year-old Male patient recently diagnosed with Non-ischemic Dilated Cardiomyopathy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06747429",
+        "patient_filters": {
+            "age": 55,
+            "sex": "Male",
+            "condition": "Non-ischemic Dilated Cardiomyopathy"
+        }
+    },
+    {
+        "query_text": "A 42-year-old Female patient recently diagnosed with Cholangiocarcinoma is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06340646",
+        "patient_filters": {
+            "age": 42,
+            "sex": "Female",
+            "condition": "Cholangiocarcinoma"
+        }
+    },
+    {
+        "query_text": "A 38-year-old Female patient recently diagnosed with Hemiparetic Stroke is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06931509",
+        "patient_filters": {
+            "age": 38,
+            "sex": "Female",
+            "condition": "Hemiparetic Stroke"
+        }
+    },
+    {
+        "query_text": "A 55-year-old Female patient recently diagnosed with Nitrous Oxide Abuse is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05540561",
+        "patient_filters": {
+            "age": 55,
+            "sex": "Female",
+            "condition": "Nitrous Oxide Abuse"
+        }
+    },
+    {
+        "query_text": "A 54-year-old Female patient recently diagnosed with Surgeries Undergoing General Anesthesia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07224243",
+        "patient_filters": {
+            "age": 54,
+            "sex": "Female",
+            "condition": "Surgeries Undergoing General Anesthesia"
+        }
+    },
+    {
+        "query_text": "A 84-year-old Male patient recently diagnosed with Brain and Central Nervous System Tumors is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT00935090",
+        "patient_filters": {
+            "age": 84,
+            "sex": "Male",
+            "condition": "Brain and Central Nervous System Tumors"
+        }
+    },
+    {
+        "query_text": "A 42-year-old Male patient recently diagnosed with Bacteremia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05721781",
+        "patient_filters": {
+            "age": 42,
+            "sex": "Male",
+            "condition": "Bacteremia"
+        }
+    },
+    {
+        "query_text": "A 81-year-old Male patient recently diagnosed with Frail Elderly Syndrome is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03209414",
+        "patient_filters": {
+            "age": 81,
+            "sex": "Male",
+            "condition": "Frail Elderly Syndrome"
+        }
+    },
+    {
+        "query_text": "A 16-year-old Female patient recently diagnosed with Idiopathic Toe Walking is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07090057",
+        "patient_filters": {
+            "age": 16,
+            "sex": "Female",
+            "condition": "Idiopathic Toe Walking"
+        }
+    },
+    {
+        "query_text": "A 41-year-old Female patient recently diagnosed with Cardiopulmonary Resuscitation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06552299",
+        "patient_filters": {
+            "age": 41,
+            "sex": "Female",
+            "condition": "Cardiopulmonary Resuscitation"
+        }
+    },
+    {
+        "query_text": "A 97-year-old FEMALE patient recently diagnosed with Transgenderism is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04254354",
+        "patient_filters": {
+            "age": 97,
+            "sex": "FEMALE",
+            "condition": "Transgenderism"
+        }
+    },
+    {
+        "query_text": "A 67-year-old Female patient recently diagnosed with Lipid Disorder is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06488105",
+        "patient_filters": {
+            "age": 67,
+            "sex": "Female",
+            "condition": "Lipid Disorder"
+        }
+    },
+    {
+        "query_text": "A 7-year-old Female patient recently diagnosed with Henoch-Schonlein Purpura is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05937880",
+        "patient_filters": {
+            "age": 7,
+            "sex": "Female",
+            "condition": "Henoch-Schonlein Purpura"
+        }
+    },
+    {
+        "query_text": "A 47-year-old Male patient recently diagnosed with HFpEF - Heart Failure With Preserved Ejection Fraction is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07223242",
+        "patient_filters": {
+            "age": 47,
+            "sex": "Male",
+            "condition": "HFpEF - Heart Failure With Preserved Ejection Fraction"
+        }
+    },
+    {
+        "query_text": "A 66-year-old Male patient recently diagnosed with Hodgkin Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT01676805",
+        "patient_filters": {
+            "age": 66,
+            "sex": "Male",
+            "condition": "Hodgkin Disease"
+        }
+    },
+    {
+        "query_text": "A 56-year-old Male patient recently diagnosed with Insomnia Chronic is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06749951",
+        "patient_filters": {
+            "age": 56,
+            "sex": "Male",
+            "condition": "Insomnia Chronic"
+        }
+    },
+    {
+        "query_text": "A 96-year-old Female patient recently diagnosed with Coronary Angiography is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06890312",
+        "patient_filters": {
+            "age": 96,
+            "sex": "Female",
+            "condition": "Coronary Angiography"
+        }
+    },
+    {
+        "query_text": "A 95-year-old Male patient recently diagnosed with Spontaneous Coronary Artery Dissection is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04906356",
+        "patient_filters": {
+            "age": 95,
+            "sex": "Male",
+            "condition": "Spontaneous Coronary Artery Dissection"
+        }
+    },
+    {
+        "query_text": "A 45-year-old Female patient recently diagnosed with Myocardial Bridge of Coronary Artery is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06857838",
+        "patient_filters": {
+            "age": 45,
+            "sex": "Female",
+            "condition": "Myocardial Bridge of Coronary Artery"
+        }
+    },
+    {
+        "query_text": "A 77-year-old Male patient recently diagnosed with Magnesium Sulfate is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07181564",
+        "patient_filters": {
+            "age": 77,
+            "sex": "Male",
+            "condition": "Magnesium Sulfate"
+        }
+    },
+    {
+        "query_text": "A 85-year-old Female patient recently diagnosed with Liver Cancer is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04731558",
+        "patient_filters": {
+            "age": 85,
+            "sex": "Female",
+            "condition": "Liver Cancer"
+        }
+    },
+    {
+        "query_text": "A 73-year-old Male patient recently diagnosed with Peripheral Neuropathy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07025005",
+        "patient_filters": {
+            "age": 73,
+            "sex": "Male",
+            "condition": "Peripheral Neuropathy"
+        }
+    },
+    {
+        "query_text": "A 63-year-old Male patient recently diagnosed with Mild Hypoxic Ischemic Encephalopathy of Newborn is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04621279",
+        "patient_filters": {
+            "age": 63,
+            "sex": "Male",
+            "condition": "Mild Hypoxic Ischemic Encephalopathy of Newborn"
+        }
+    },
+    {
+        "query_text": "A 25-year-old Male patient recently diagnosed with AMPD3 is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06092346",
+        "patient_filters": {
+            "age": 25,
+            "sex": "Male",
+            "condition": "AMPD3"
+        }
+    },
+    {
+        "query_text": "A 76-year-old Female patient recently diagnosed with Advanced Solid Tumors is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05880043",
+        "patient_filters": {
+            "age": 76,
+            "sex": "Female",
+            "condition": "Advanced Solid Tumors"
+        }
+    },
+    {
+        "query_text": "A 19-year-old Female patient recently diagnosed with Coronary Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07316452",
+        "patient_filters": {
+            "age": 19,
+            "sex": "Female",
+            "condition": "Coronary Disease"
+        }
+    },
+    {
+        "query_text": "A 45-year-old Female patient recently diagnosed with Post-traumatic Stress Disorder is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT01627301",
+        "patient_filters": {
+            "age": 45,
+            "sex": "Female",
+            "condition": "Post-traumatic Stress Disorder"
+        }
+    },
+    {
+        "query_text": "A 62-year-old Female patient recently diagnosed with Myocarditis is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07077304",
+        "patient_filters": {
+            "age": 62,
+            "sex": "Female",
+            "condition": "Myocarditis"
+        }
+    },
+    {
+        "query_text": "A 75-year-old Male patient recently diagnosed with Refractory Heart Failure is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07252531",
+        "patient_filters": {
+            "age": 75,
+            "sex": "Male",
+            "condition": "Refractory Heart Failure"
+        }
+    },
+    {
+        "query_text": "A 26-year-old Male patient recently diagnosed with Hyperlipidemia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07311941",
+        "patient_filters": {
+            "age": 26,
+            "sex": "Male",
+            "condition": "Hyperlipidemia"
+        }
+    },
+    {
+        "query_text": "A 71-year-old Female patient recently diagnosed with Cardiomyopathy Ischemic is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06570902",
+        "patient_filters": {
+            "age": 71,
+            "sex": "Female",
+            "condition": "Cardiomyopathy Ischemic"
+        }
+    },
+    {
+        "query_text": "A 31-year-old Male patient recently diagnosed with Subjects With Diabetes and DFU With a Suspicion of DFO is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06066801",
+        "patient_filters": {
+            "age": 31,
+            "sex": "Male",
+            "condition": "Subjects With Diabetes and DFU With a Suspicion of DFO"
+        }
+    },
+    {
+        "query_text": "A 52-year-old Female patient recently diagnosed with Flow Diverter is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06943729",
+        "patient_filters": {
+            "age": 52,
+            "sex": "Female",
+            "condition": "Flow Diverter"
+        }
+    },
+    {
+        "query_text": "A 82-year-old Female patient recently diagnosed with Hemorrhoid is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07026513",
+        "patient_filters": {
+            "age": 82,
+            "sex": "Female",
+            "condition": "Hemorrhoid"
+        }
+    },
+    {
+        "query_text": "A 63-year-old Female patient recently diagnosed with Ankylosing Spondylitis (AS) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06650228",
+        "patient_filters": {
+            "age": 63,
+            "sex": "Female",
+            "condition": "Ankylosing Spondylitis (AS)"
+        }
+    },
+    {
+        "query_text": "A 5-year-old Male patient recently diagnosed with RASopathies is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07464821",
+        "patient_filters": {
+            "age": 5,
+            "sex": "Male",
+            "condition": "RASopathies"
+        }
+    },
+    {
+        "query_text": "A 39-year-old Male patient recently diagnosed with Treatment of Atrial Fibrilation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07459387",
+        "patient_filters": {
+            "age": 39,
+            "sex": "Male",
+            "condition": "Treatment of Atrial Fibrilation"
+        }
+    },
+    {
+        "query_text": "A 54-year-old Female patient recently diagnosed with Critical Limb Ischemia (CLI) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07006467",
+        "patient_filters": {
+            "age": 54,
+            "sex": "Female",
+            "condition": "Critical Limb Ischemia (CLI)"
+        }
+    },
+    {
+        "query_text": "A 39-year-old Male patient recently diagnosed with Thromboangiitis Obliterans (Buerger's Disease) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07215923",
+        "patient_filters": {
+            "age": 39,
+            "sex": "Male",
+            "condition": "Thromboangiitis Obliterans (Buerger's Disease)"
+        }
+    },
+    {
+        "query_text": "A 46-year-old Male patient recently diagnosed with Pre Hypertension is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06363305",
+        "patient_filters": {
+            "age": 46,
+            "sex": "Male",
+            "condition": "Pre Hypertension"
+        }
+    },
+    {
+        "query_text": "A 57-year-old Female patient recently diagnosed with Malignant Hypertension is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03755726",
+        "patient_filters": {
+            "age": 57,
+            "sex": "Female",
+            "condition": "Malignant Hypertension"
+        }
+    },
+    {
+        "query_text": "A 41-year-old FEMALE patient recently diagnosed with Cardiovascular Diseases in Pregnancy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06004544",
+        "patient_filters": {
+            "age": 41,
+            "sex": "FEMALE",
+            "condition": "Cardiovascular Diseases in Pregnancy"
+        }
+    },
+    {
+        "query_text": "A 68-year-old Male patient recently diagnosed with Post Operative Pain is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06568770",
+        "patient_filters": {
+            "age": 68,
+            "sex": "Male",
+            "condition": "Post Operative Pain"
+        }
+    },
+    {
+        "query_text": "A 86-year-old Male patient recently diagnosed with Angina is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05634031",
+        "patient_filters": {
+            "age": 86,
+            "sex": "Male",
+            "condition": "Angina"
+        }
+    },
+    {
+        "query_text": "A 34-year-old Female patient recently diagnosed with Heart Disease Congenital is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06690151",
+        "patient_filters": {
+            "age": 34,
+            "sex": "Female",
+            "condition": "Heart Disease Congenital"
+        }
+    },
+    {
+        "query_text": "A 56-year-old Male patient recently diagnosed with Hyperuricemia or Gout is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06834230",
+        "patient_filters": {
+            "age": 56,
+            "sex": "Male",
+            "condition": "Hyperuricemia or Gout"
+        }
+    },
+    {
+        "query_text": "A 50-year-old Female patient recently diagnosed with Brain Tumor is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05287750",
+        "patient_filters": {
+            "age": 50,
+            "sex": "Female",
+            "condition": "Brain Tumor"
+        }
+    },
+    {
+        "query_text": "A 57-year-old Female patient recently diagnosed with Transcatheter Aortic Valve Implantation (TAVI) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06962371",
+        "patient_filters": {
+            "age": 57,
+            "sex": "Female",
+            "condition": "Transcatheter Aortic Valve Implantation (TAVI)"
+        }
+    },
+    {
+        "query_text": "A 76-year-old Female patient recently diagnosed with Ischemic Optic Neuropathy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT03475173",
+        "patient_filters": {
+            "age": 76,
+            "sex": "Female",
+            "condition": "Ischemic Optic Neuropathy"
+        }
+    },
+    {
+        "query_text": "A 44-year-old Female patient recently diagnosed with Extracorporeal Membrane Oxygenation Complication is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04273607",
+        "patient_filters": {
+            "age": 44,
+            "sex": "Female",
+            "condition": "Extracorporeal Membrane Oxygenation Complication"
+        }
+    },
+    {
+        "query_text": "A 21-year-old Male patient recently diagnosed with Interventional is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT02778724",
+        "patient_filters": {
+            "age": 21,
+            "sex": "Male",
+            "condition": "Interventional"
+        }
+    },
+    {
+        "query_text": "A 19-year-old Female patient recently diagnosed with ICI-myocarditis is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06734689",
+        "patient_filters": {
+            "age": 19,
+            "sex": "Female",
+            "condition": "ICI-myocarditis"
+        }
+    },
+    {
+        "query_text": "A 58-year-old Male patient recently diagnosed with Ictus is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07119827",
+        "patient_filters": {
+            "age": 58,
+            "sex": "Male",
+            "condition": "Ictus"
+        }
+    },
+    {
+        "query_text": "A 94-year-old Male patient recently diagnosed with Parkinson's Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT02194816",
+        "patient_filters": {
+            "age": 94,
+            "sex": "Male",
+            "condition": "Parkinson's Disease"
+        }
+    },
+    {
+        "query_text": "A 60-year-old Male patient recently diagnosed with Non-hodgkin Lymphoma is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07249528",
+        "patient_filters": {
+            "age": 60,
+            "sex": "Male",
+            "condition": "Non-hodgkin Lymphoma"
+        }
+    },
+    {
+        "query_text": "A 45-year-old Female patient recently diagnosed with Refractory Multiple Myeloma is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06138275",
+        "patient_filters": {
+            "age": 45,
+            "sex": "Female",
+            "condition": "Refractory Multiple Myeloma"
+        }
+    },
+    {
+        "query_text": "A 96-year-old Male patient recently diagnosed with Vascular Diseases is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05620186",
+        "patient_filters": {
+            "age": 96,
+            "sex": "Male",
+            "condition": "Vascular Diseases"
+        }
+    },
+    {
+        "query_text": "A 83-year-old Male patient recently diagnosed with Non-obstructive Hypertrophic Cardiomyopathy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07023614",
+        "patient_filters": {
+            "age": 83,
+            "sex": "Male",
+            "condition": "Non-obstructive Hypertrophic Cardiomyopathy"
+        }
+    },
+    {
+        "query_text": "A 33-year-old Female patient recently diagnosed with Symptomatic Venous Thromboembolism (VTE) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07213778",
+        "patient_filters": {
+            "age": 33,
+            "sex": "Female",
+            "condition": "Symptomatic Venous Thromboembolism (VTE)"
+        }
+    },
+    {
+        "query_text": "A 50-year-old Male patient recently diagnosed with HFrEF - Heart Failure With Reduced Ejection Fraction is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07029503",
+        "patient_filters": {
+            "age": 50,
+            "sex": "Male",
+            "condition": "HFrEF - Heart Failure With Reduced Ejection Fraction"
+        }
+    },
+    {
+        "query_text": "A 56-year-old Female patient recently diagnosed with Depression is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04877197",
+        "patient_filters": {
+            "age": 56,
+            "sex": "Female",
+            "condition": "Depression"
+        }
+    },
+    {
+        "query_text": "A 49-year-old Male patient recently diagnosed with Pre-Diabetes is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06446531",
+        "patient_filters": {
+            "age": 49,
+            "sex": "Male",
+            "condition": "Pre-Diabetes"
+        }
+    },
+    {
+        "query_text": "A 26-year-old Male patient recently diagnosed with Danon Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06214507",
+        "patient_filters": {
+            "age": 26,
+            "sex": "Male",
+            "condition": "Danon Disease"
+        }
+    },
+    {
+        "query_text": "A 65-year-old Male patient recently diagnosed with Triglycerides Glucose Index is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07154186",
+        "patient_filters": {
+            "age": 65,
+            "sex": "Male",
+            "condition": "Triglycerides Glucose Index"
+        }
+    },
+    {
+        "query_text": "A 36-year-old Male patient recently diagnosed with Non-communicable Diseases (NCDs) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05596773",
+        "patient_filters": {
+            "age": 36,
+            "sex": "Male",
+            "condition": "Non-communicable Diseases (NCDs)"
+        }
+    },
+    {
+        "query_text": "A 46-year-old Female patient recently diagnosed with Aortic Dissection is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05999188",
+        "patient_filters": {
+            "age": 46,
+            "sex": "Female",
+            "condition": "Aortic Dissection"
+        }
+    },
+    {
+        "query_text": "A 59-year-old Female patient recently diagnosed with Atrial Fibrillation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06455098",
+        "patient_filters": {
+            "age": 59,
+            "sex": "Female",
+            "condition": "Atrial Fibrillation"
+        }
+    },
+    {
+        "query_text": "A 61-year-old FEMALE patient recently diagnosed with Stress is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06811896",
+        "patient_filters": {
+            "age": 61,
+            "sex": "FEMALE",
+            "condition": "Stress"
+        }
+    },
+    {
+        "query_text": "A 70-year-old Female patient recently diagnosed with Chronic Lymphocytic Leukaemia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06651970",
+        "patient_filters": {
+            "age": 70,
+            "sex": "Female",
+            "condition": "Chronic Lymphocytic Leukaemia"
+        }
+    },
+    {
+        "query_text": "A 68-year-old Male patient recently diagnosed with Intracranial Hemorrhages is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT04298723",
+        "patient_filters": {
+            "age": 68,
+            "sex": "Male",
+            "condition": "Intracranial Hemorrhages"
+        }
+    },
+    {
+        "query_text": "A 46-year-old Female patient recently diagnosed with Right Heart Failure is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05450328",
+        "patient_filters": {
+            "age": 46,
+            "sex": "Female",
+            "condition": "Right Heart Failure"
+        }
+    },
+    {
+        "query_text": "A 57-year-old Female patient recently diagnosed with Cardiometabolic Risk Factors is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06775132",
+        "patient_filters": {
+            "age": 57,
+            "sex": "Female",
+            "condition": "Cardiometabolic Risk Factors"
+        }
+    },
+    {
+        "query_text": "A 93-year-old Male patient recently diagnosed with Stable Angina (SA) is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06996639",
+        "patient_filters": {
+            "age": 93,
+            "sex": "Male",
+            "condition": "Stable Angina (SA)"
+        }
+    },
+    {
+        "query_text": "A 73-year-old Female patient recently diagnosed with Hammer Toe Syndrome is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05228340",
+        "patient_filters": {
+            "age": 73,
+            "sex": "Female",
+            "condition": "Hammer Toe Syndrome"
+        }
+    },
+    {
+        "query_text": "A 0-year-old Female patient recently diagnosed with Thrombocytopenia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06676904",
+        "patient_filters": {
+            "age": 0,
+            "sex": "Female",
+            "condition": "Thrombocytopenia"
+        }
+    },
+    {
+        "query_text": "A 44-year-old Female patient recently diagnosed with Peripheral Arterial Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06480760",
+        "patient_filters": {
+            "age": 44,
+            "sex": "Female",
+            "condition": "Peripheral Arterial Disease"
+        }
+    },
+    {
+        "query_text": "A 74-year-old Female patient recently diagnosed with Relapsed/Refractory Systemic Light Chain Amyloidosis is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06292780",
+        "patient_filters": {
+            "age": 74,
+            "sex": "Female",
+            "condition": "Relapsed/Refractory Systemic Light Chain Amyloidosis"
+        }
+    },
+    {
+        "query_text": "A 33-year-old Male patient recently diagnosed with Metabolically Healthy Obesity is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07559227",
+        "patient_filters": {
+            "age": 33,
+            "sex": "Male",
+            "condition": "Metabolically Healthy Obesity"
+        }
+    },
+    {
+        "query_text": "A 36-year-old FEMALE patient recently diagnosed with Occupational Stress is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07111026",
+        "patient_filters": {
+            "age": 36,
+            "sex": "FEMALE",
+            "condition": "Occupational Stress"
+        }
+    },
+    {
+        "query_text": "A 52-year-old Female patient recently diagnosed with Medical Misinformation is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07601308",
+        "patient_filters": {
+            "age": 52,
+            "sex": "Female",
+            "condition": "Medical Misinformation"
+        }
+    },
+    {
+        "query_text": "A 70-year-old Male patient recently diagnosed with Acute Decompensated Heart Failure is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT00762008",
+        "patient_filters": {
+            "age": 70,
+            "sex": "Male",
+            "condition": "Acute Decompensated Heart Failure"
+        }
+    },
+    {
+        "query_text": "A 44-year-old Female patient recently diagnosed with Anal Fistula is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06803550",
+        "patient_filters": {
+            "age": 44,
+            "sex": "Female",
+            "condition": "Anal Fistula"
+        }
+    },
+    {
+        "query_text": "A 41-year-old Male patient recently diagnosed with Varicose Veins Leg is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07334028",
+        "patient_filters": {
+            "age": 41,
+            "sex": "Male",
+            "condition": "Varicose Veins Leg"
+        }
+    },
+    {
+        "query_text": "A 43-year-old Female patient recently diagnosed with Migraine With Aura is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07349004",
+        "patient_filters": {
+            "age": 43,
+            "sex": "Female",
+            "condition": "Migraine With Aura"
+        }
+    },
+    {
+        "query_text": "A 68-year-old Female patient recently diagnosed with Vasoplegic Syndrome of Cardiac Surgery is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06934798",
+        "patient_filters": {
+            "age": 68,
+            "sex": "Female",
+            "condition": "Vasoplegic Syndrome of Cardiac Surgery"
+        }
+    },
+    {
+        "query_text": "A 66-year-old Female patient recently diagnosed with Behcet Disease and Vascular Involvement is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07375940",
+        "patient_filters": {
+            "age": 66,
+            "sex": "Female",
+            "condition": "Behcet Disease and Vascular Involvement"
+        }
+    },
+    {
+        "query_text": "A 48-year-old Female patient recently diagnosed with Familial Hypercholesterolemias is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06960902",
+        "patient_filters": {
+            "age": 48,
+            "sex": "Female",
+            "condition": "Familial Hypercholesterolemias"
+        }
+    },
+    {
+        "query_text": "A 97-year-old Female patient recently diagnosed with Pancreatic Neoplasms is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06953193",
+        "patient_filters": {
+            "age": 97,
+            "sex": "Female",
+            "condition": "Pancreatic Neoplasms"
+        }
+    },
+    {
+        "query_text": "A 51-year-old Female patient recently diagnosed with Chronic Limb-Threatening Ischemia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06264843",
+        "patient_filters": {
+            "age": 51,
+            "sex": "Female",
+            "condition": "Chronic Limb-Threatening Ischemia"
+        }
+    },
+    {
+        "query_text": "A 53-year-old Female patient recently diagnosed with Varicose Ulcer is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06812520",
+        "patient_filters": {
+            "age": 53,
+            "sex": "Female",
+            "condition": "Varicose Ulcer"
+        }
+    },
+    {
+        "query_text": "A 74-year-old Male patient recently diagnosed with Aging is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05808686",
+        "patient_filters": {
+            "age": 74,
+            "sex": "Male",
+            "condition": "Aging"
+        }
+    },
+    {
+        "query_text": "A 55-year-old Male patient recently diagnosed with Transthyretin Amyloidosis With Cardiomyopathy is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07052903",
+        "patient_filters": {
+            "age": 55,
+            "sex": "Male",
+            "condition": "Transthyretin Amyloidosis With Cardiomyopathy"
+        }
+    },
+    {
+        "query_text": "A 5-year-old Female patient recently diagnosed with Kawasaki Disease is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07291245",
+        "patient_filters": {
+            "age": 5,
+            "sex": "Female",
+            "condition": "Kawasaki Disease"
+        }
+    },
+    {
+        "query_text": "A 36-year-old Female patient recently diagnosed with Reconstructive Surgical Procedures is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07164040",
+        "patient_filters": {
+            "age": 36,
+            "sex": "Female",
+            "condition": "Reconstructive Surgical Procedures"
+        }
+    },
+    {
+        "query_text": "A 29-year-old Female patient recently diagnosed with Cardiac Arrhythmia is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT05539040",
+        "patient_filters": {
+            "age": 29,
+            "sex": "Female",
+            "condition": "Cardiac Arrhythmia"
+        }
+    },
+    {
+        "query_text": "A 64-year-old Female patient recently diagnosed with Uncontrolled Hypertension is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT07031739",
+        "patient_filters": {
+            "age": 64,
+            "sex": "Female",
+            "condition": "Uncontrolled Hypertension"
+        }
+    },
+    {
+        "query_text": "A 75-year-old Male patient recently diagnosed with Heart Diseases is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06769880",
+        "patient_filters": {
+            "age": 75,
+            "sex": "Male",
+            "condition": "Heart Diseases"
+        }
+    },
+    {
+        "query_text": "A 50-year-old Female patient recently diagnosed with Elevated Lipoprotein(a) Level is looking for relevant clinical trials.",
+        "expected_trial_id": "NCT06014060",
+        "patient_filters": {
+            "age": 50,
+            "sex": "Female",
+            "condition": "Elevated Lipoprotein(a) Level"
+        }
+    }
+]

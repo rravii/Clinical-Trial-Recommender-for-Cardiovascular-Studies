@@ -1,0 +1,70 @@
+{
+  "method_a": {
+    "precision_at_k": 0.0854,
+    "recall_at_k": 0.4133,
+    "ndcg_at_k": 0.2671,
+    "mrr": 0.2218,
+    "num_hits": 0.4133,
+    "query_idx": 150.5,
+    "found": 0.4133,
+    "method": "Method A - Baseline",
+    "queries": 300,
+    "k": 10,
+    "found_count": 124
+  },
+  "method_b": {
+    "precision_at_k": 0.1041,
+    "recall_at_k": 0.5033,
+    "ndcg_at_k": 0.3234,
+    "mrr": 0.2675,
+    "num_hits": 0.5033,
+    "query_idx": 150.5,
+    "found": 0.5033,
+    "method": "Method B - Hybrid",
+    "queries": 300,
+    "k": 10,
+    "found_count": 151
+  },
+  "improvement": {
+    "precision_gain": 0.0187,
+    "recall_gain": 0.0900,
+    "ndcg_gain": 0.0563,
+    "mrr_gain": 0.0457
+  },
+  "method_a_perturbed": {
+    "precision_at_k": 0.0742,
+    "recall_at_k": 0.3598,
+    "ndcg_at_k": 0.2054,
+    "mrr": 0.1594,
+    "num_hits": 0.3598,
+    "query_idx": 150.5,
+    "found": 0.3598,
+    "method": "Method A - Baseline (Perturbed)",
+    "queries": 300,
+    "k": 10,
+    "found_count": 108
+  },
+  "method_b_perturbed": {
+    "precision_at_k": 0.1028,
+    "recall_at_k": 0.4961,
+    "ndcg_at_k": 0.2916,
+    "mrr": 0.2278,
+    "num_hits": 0.4961,
+    "query_idx": 150.5,
+    "found": 0.4961,
+    "method": "Method B - Hybrid (Perturbed)",
+    "queries": 300,
+    "k": 10,
+    "found_count": 149
+  },
+  "robustness": {
+    "method_a_precision_drop": -0.0112,
+    "method_a_recall_drop": -0.0535,
+    "method_a_ndcg_drop": -0.0617,
+    "method_a_mrr_drop": -0.0624,
+    "method_b_precision_drop": -0.0013,
+    "method_b_recall_drop": -0.0072,
+    "method_b_ndcg_drop": -0.0318,
+    "method_b_mrr_drop": -0.0397
+  }
+}
